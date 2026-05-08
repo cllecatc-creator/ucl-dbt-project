@@ -1,0 +1,15 @@
+﻿name: 'ucl_dbt_project'
+version: '1.0.0'
+
+profile: 'default'
+
+model-paths: ["models"]
+
+models:
+  ucl_dbt_project:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: view
+    mart:
+      +materialized: table
